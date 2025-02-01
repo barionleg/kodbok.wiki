@@ -1,7 +1,9 @@
 [Welcome to the kodbok wiki!
-](https://github.com/barionleg/kodbok/wiki/)
+](https://github.com/barionleg/kodbok/wiki/Home)
 
+https://barionleg.github.io/kodbok/
 
+https://barionleg.github.io/kodbok/boockob/savko/Savko_Lilia_Mefodyevna.rtf
 
 
 https://daisy.org/activities/software/
