@@ -1,7 +1,11 @@
 [Welcome to the kodbok wiki!
 ](https://github.com/barionleg/kodbok/wiki/Home)
 
-https://barionleg.github.io/kodbok/
+https://barionleg.github.io/kodbok/boockob/spravochnik_ambulance/Spravochnik_vracha.pdf
+
+![image](https://github.com/user-attachments/assets/3e4ac581-368e-416a-bcf2-e468fc0eec3b)
+
+
 
 https://barionleg.github.io/kodbok/boockob/savko/Savko_Lilia_Mefodyevna.rtf
 
