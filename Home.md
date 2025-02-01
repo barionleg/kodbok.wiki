@@ -1,13 +1,43 @@
 [Welcome to the kodbok wiki!
 ](https://github.com/barionleg/kodbok/wiki/Home)
 
+https://barionleg.github.io/kodbok/
+
+___
+___
+
 https://barionleg.github.io/kodbok/boockob/spravochnik_ambulance/Spravochnik_vracha.pdf
 
 ![image](https://github.com/user-attachments/assets/3e4ac581-368e-416a-bcf2-e468fc0eec3b)
 
-
+___
+___
 
 https://barionleg.github.io/kodbok/boockob/savko/Savko_Lilia_Mefodyevna.rtf
+
+___
+___
+
+14 books
+
+military medical sugery
+
+![image](https://github.com/user-attachments/assets/324f5603-3092-4052-b068-6d4bc0cbc924)
+
+
+Военный энциклопедический лексикон: Том XIV.
+
+Всего томов 14 
+Вернуться к списку томов
+
+Издательство: Тип. штаба военно-учебных заведений
+
+Место издания: СПб.
+
+Год издания: 1858
+
+___
+___
 
 
 https://daisy.org/activities/software/
