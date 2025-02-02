@@ -1,7 +1,17 @@
 [Welcome to the kodbok wiki!
 ](https://github.com/barionleg/kodbok/wiki/Home)
 
-https://barionleg.github.io/kodbok/
+
+___
+___
+
+https://barionleg.github.io/kodbok/schwesters_notice/
+
+
+# NOTICE 4 SCHVESTERS МЕДИЦИНСКИЙ СПРАВОЧНИК
+
+
+![Н В  КОЛЕСНИКОВ И   Н  ВÅRgАВЕЛИДЗЕ  А  Н  ШАБАНОВ ](https://github.com/user-attachments/assets/63e0511c-1dbe-4c34-925d-3745f4d6cf04)
 
 ___
 ___
