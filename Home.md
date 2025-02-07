@@ -11,7 +11,9 @@ https://barionleg.github.io/kodbok/schwesters_notice/
 # NOTICE 4 SCHVESTERS МЕДИЦИНСКИЙ СПРАВОЧНИК
 
 
-![Н В  КОЛЕСНИКОВ И   Н  ВÅRgАВЕЛИДЗЕ  А  Н  ШАБАНОВ ](https://github.com/user-attachments/assets/63e0511c-1dbe-4c34-925d-3745f4d6cf04)
+МЕДИЦИНСКИЙ СД☧АВООЧНИК ДЛЯRФЕЛШЕД☧ÅВ медgиз 1952
+
+![msII](https://github.com/user-attachments/assets/37a56be9-8dc7-4674-bd4b-7df626dc253f)
 
 ___
 ___
