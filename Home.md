@@ -13,6 +13,7 @@ https://barionleg.github.io/kodbok/schwester_notice.html
 
 # NOTICE 4 SCHVESTERS МЕДИЦИНСКИЙ СПРАВОЧНИК
 
+https://barionleg.github.io/kodbok/schwester_notice.html
 
 МЕДИЦИНСКИЙ СД☧АВООЧНИК ДЛЯRФЕЛШЕД☧ÅВ медgиз 1952
 
