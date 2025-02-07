@@ -1,4 +1,4 @@
-[Welcome to the kodbok wiki!
+[Welcome to the kodbök wiki!
 ](https://github.com/barionleg/kodbok/wiki/Home)
 
 
