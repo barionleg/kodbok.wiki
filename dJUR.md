@@ -1,5 +1,9 @@
 ### [Welcome to the kodbök wiki!](https://github.com/barionleg/kodbok/wiki/Home)
 
+# https://barionleg.github.io/kodbok/djur/moo.html
+
+# https://barionleg.github.io/kodbok/djur/moo_Chirvinskiy_N_P_Obschee_zhivotnovodstvo_moo.pdf
+
 
 ___
 
