@@ -1,5 +1,8 @@
+### [Welcome to the kodbök wiki!](https://github.com/barionleg/kodbok/wiki/Home)
 
 
+___
+___
 
 
 ![image](https://github.com/user-attachments/assets/315822c7-4d78-4b69-945a-d543c0119448)
