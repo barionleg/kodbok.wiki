@@ -21,7 +21,7 @@ Physic Chemie Nåtiв enad dialekts РУССКИЙ ₽_Russi & $_RußiЯ [*menД
 ღრუბლიЯ, სადაც ხუროთმოძღვრულ ძეგლებს თუ სახალხო виноституциЯRL ინსტიტუტებს ქარვისფერი ქვევრები ადგას, ანუ ე.წ დამახინჯებული "რუსეთი" [ყოფილი მოწანწკარე რუდან Донецклис დონეცკლის მიდამოებში. საქწყალკანალის виадукт გაფართოებასთან დაკავშირებით, ე.წ. შავი ზღვის ხევში, ანუ *kara genis* მოიმატა წყლის დონემ და Physic Chemie ფიზიკისა და ქიმიის ამ მთვარე პლანეტაზე გავრცელებული კანონების თანახმად ანუ რომელიც პრინციპში არ ითარგმნება და თარგმანი მხოლოდ პრელიმინერად ხასიათს ატარებს დუქანში სადღეგრძელოს წარმომთქმელი ტოლიბაშის ანუ თამადისა და პუბლიკის გასაგებად. ამიტომ ამ საგნების შესწავლა რეკომენდირებულია დვორდიგინალ ენადდიალექტ, ლომონოსოვ მენდელეევისა და [P_Russi] პრუსიის ენად: Translit ABC. ], რომელის საწინდარი დომენი uR. [иР], რევერსალურად ჼUNIVÆRSAL .Ru EcoнomiCAЯRL საწყისი, სამედიცინო დაზღვევის საწყისი by IngeniEuRed genetic roots  ეკა და იკა შეერთებით, სტერეო ვოჯახსის საფუძველზე, აგრეთვე [NycliAR ნიკლიარ ანუ სუფთა ამჟამასდ](https://ru.wikipedia.org/wiki/Нуклеарная_семья) && [extented or Расширенная семья От СЕМЬЯmიегО](https://en.wikipedia.org/wiki/Extended_family)
 . ისევე როგორც აწ იმ დროისათვის შეერთებული ნორდიკ ლენდერ ანუ NORdIC LANdER, Norlang, NoRlÄჼ ...
 uuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuu
-uuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuu... მოისმინეთ AudioкнигА Audiokн"ი.g.А ge@ გეატ. თარგმანი არ შეესაბამება და ის მხოლოდ დაახლოებით გაგებისათვის არის სუფრის მმართველების ანუ თამადების ტექსტების აზრობრივი მართებულობისათვის.
+uuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuu... მოისმინეთ [AudioкнигА Audiokн"ი.g.А ge@ გეატ](https://github.com/barionleg/geat/wiki). თარგმანი არ შეესაბამება და ის მხოლოდ დაახლოებით გაგებისათვის არის სუფრის მმართველების ანუ თამადების ტექსტების აზრობრივი მართებულობისათვის.
 
 
 
@@ -31,4 +31,5 @@ uuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuu
 ![image](https://github.com/user-attachments/assets/007c98ec-0d2a-499f-b08e-03eb15de7ee5)
 
 
-[ იკაკო ICKA©°](https://github.com/barionleg/kodbok)
+[ტი=800
+ იკაკო ICKA©°](https://github.com/barionleg/kodbok)
