@@ -28,5 +28,7 @@ uuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuu
 
 ![melodia_aibolem_RNA_იЛøტ_STARBÅRgCB](https://github.com/user-attachments/assets/71272574-6057-4baf-b0f6-cca01980e1ed)
 
+![image](https://github.com/user-attachments/assets/007c98ec-0d2a-499f-b08e-03eb15de7ee5)
 
 
+[ იკაკო ICKA©°](https://github.com/barionleg/kodbok)
