@@ -12,6 +12,8 @@ Physic Chemie Nåtiв enad dialekts РУССКИЙ ₽_Russi & $_RußiЯ [*menД
 
 ![image](https://github.com/user-attachments/assets/6f6d9e11-a507-4ade-b2c0-f49cf469bfe7)
 
+иР вод 
+
 ღრუბლიЯ, სადაც ხუროთმოძღვრულ ძეგლებს თუ სახალხო виноституциЯRL ინსტიტუტებს ქარვისფერი ქვევრები ადგას, ანუ ე.წ დამახინჯებული "რუსეთი" [ყოფილი მოწანწკარე რუდან Донецклис დონეცკლის მიდამოებში. საქწყალკანალის виадукт გაფართოებასთან დაკავშირებით, ე.წ. შავი ზღვის ხევში, ანუ *kara genis* მოიმატა წყლის დონემ და Physic Chemie ფიზიკისა და ქიმიის ამ მთვარე პლანეტაზე გავრცელებული კანონების თანახმად ანუ რომელიც პრინციპში არ ითარგმნება და თარგმანი მხოლოდ პრელიმინერად ხასიათს ატარებს დუქანში სადღეგრძელოს წარმომთქმელი ტოლიბაშის ანუ თამადისა და პუბლიკის გასაგებად. ამიტომ ამ საგნების შესწავლა რეკომენდირებულია დვორდიგინალ ენადდიალექტ, ლომონოსოვ მენდელეევისა და [P_Russi] პრუსიის ენად: Translit ABC. ], რომელის საწინდარი დომენი uR. [иР], რევერსალურად ჼUNIVÆRSAL .Ru EcoнomiCAЯRL საწყისი, სამედიცინო დაზღვევის საწყისი by IngeniEuRed genetic roots  ეკა და იკა შეერთებით, სტერეო ვოჯახსის საფუძველზე, აგრეთვე [NycliAR ნიკლიარ ანუ სუფთა ამჟამასდ](https://ru.wikipedia.org/wiki/Нуклеарная_семья) && [extented or Расширенная семья От СЕМЬЯmიегО](https://en.wikipedia.org/wiki/Extended_family)
 . ისევე როგორც აწ იმ დროისათვის შეერთებული ნორდიკ ლენდერ ანუ NORdIC LANdER, Norlang, NoRlÄჼ ...
 uuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuu
