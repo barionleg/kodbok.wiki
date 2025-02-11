@@ -12,7 +12,7 @@ Physic Chemie Nåtiв enad dialekts РУССКИЙ ₽_Russi & $_RußiЯ [*menД
 
 https://kartaslov.ru/Нуклеарная+семья
 
-семья от семя моего? 
+[семья от семя моего?](https://translate.google.com/?sl=ru&tl=ka&text=%D1%81%D0%B5%D0%BC%D1%8C%D1%8F%20%D0%BE%D1%82%20%D1%81%D0%B5%D0%BC%D1%8F%20%D0%BC%D0%BE%D0%B5%D0%B3%D0%BE&op=translate) 
 
 семя От семья моего!
 
