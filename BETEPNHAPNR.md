@@ -1,4 +1,10 @@
+https://github.com/barionleg/kodbok/wiki/BETEPNHAPNR
 
+ВЕТЕРИНАРИЯ 
+
+довольно понятный подход на транслит, Отоброжать нужное хоть иногда оборотными символами ...
+
+И.В. 
 
 [Биологические препараты для профилактики вирусных заболеваний животных : разработка и производство в Беларуси](https://web.archive.org/web/20190320130103/https://biblioclub.ru/index.php?page=book_red&id=443731&razdel=10652)
 [Болезни собак и кошек : комплексная диагностика и терапия: учебное пособие](https://web.archive.org/web/20190320130103/https://biblioclub.ru/index.php?page=book_red&id=482601&razdel=10652)
