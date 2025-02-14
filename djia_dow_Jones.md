@@ -14,3 +14,6 @@ https://aibolem.github.io/djia/DowJonesProject.html
 
 
 https://aibolem.github.io/djia/Dow%20Jones%20Project.pdf
+
+
+[ძიw dbA℞jones](https://barionleg.github.io/kodbok/dow/jonedex.html)
