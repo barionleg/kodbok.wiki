@@ -13,6 +13,10 @@ OBSERVERA @T ALLT SAGT ÄR OM Physic trykt på LATAN reversalt menades ИАТА�
 
 #### [.text](https://barionleg.github.io/kodbok/Theatrum_mundi_et_temporis/ARes52515_djvu.htm)
 
+#### [uR.:჻.ru](https://barionleg.github.io/kodbok/Theatrum_mundi_et_temporis/uR_hrvatski_06-Martinovic-Grisogono_na_spanjolskom%203.pdf)
+
+#### [hrvatski.:჻.икставрун ](https://barionleg.github.io/kodbok/Theatrum_mundi_et_temporis/hrvatski_06-Martinovic-Grisogono_na_spanjolskom%203.pdf)
+
 
 #### Theatrum mundi et temporis
 
