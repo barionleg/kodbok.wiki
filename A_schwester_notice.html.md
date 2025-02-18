@@ -1,4 +1,6 @@
-[Anotacion Schwesters_Notice](https://barionleg.github.io/kodbok/schwester_notice.html)
+### [Anotacion Schwesters_Notice](https://barionleg.github.io/kodbok/schwester_notice.html)
+
+# МЕДИЦИНСКИЙ СД☧АВООЧНИК ДЛЯRФЕЛШЕД☧ÅВ медgиз 1952 [Далее >](https://barionleg.github.io/kodbok/schwester_notice_files/part1.htm)
 
 edited at 20250218
 
