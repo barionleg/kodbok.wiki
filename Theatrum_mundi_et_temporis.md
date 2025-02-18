@@ -1,4 +1,4 @@
-# Theatrum mundi et temporis at [WEBARCHIVE](https://archive.org/details/ARes52515/page/n5/mode/2up)
+# [Theatrum mundi et temporis](https://github.com/barionleg/kodbok/wiki/Theatrum_mundi_et_temporis) at [WEBARCHIVE](https://archive.org/details/ARes52515/page/n5/mode/2up)
 
 #### [.Pdf](https://barionleg.github.io/kodbok/Theatrum_mundi_et_temporis/ARes52515.pdf)
 
@@ -8,6 +8,11 @@
 
 
 #### Theatrum mundi et temporis
+
+#### EARLY PHYSIC BOOK
+
+
+C:\Users..\Pictures\Theatrum mundi et temporis GALLUCCI Giovanni Paolo Edité par Giovanni Battista Somasco Venice 1588 ETAT GOOD COUVERTURE RIGIDE Mettre de côté Vendeur Sokol Books Ltd ABA ILAB London Royaume Uni Vendeur AbeBooks
 
 фреска в ранних народных винститутах и верстах какбы ранных твАРТ, где как на множистве экранах предстовляли разныэ научнэиииииииииииииииииииииииииииииииииииииииииииииииппппппппппппппппппппппппппппппппппппппппппппппппппп 
 научниие передачи знания кккккккккккккккккккккккккккккккккккккккккккккккккккккккккккккккккккккккккккккккккккккккккккккккккккккккккккккккккккккккккккк
