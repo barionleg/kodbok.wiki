@@ -15,6 +15,9 @@ https://barionleg.github.io/kodbok/schwester_notice.html
 
 ![image](https://github.com/user-attachments/assets/b8ca0a09-4ad0-4269-b5d5-b7c15a1f99e0)
 
+![image](https://github.com/user-attachments/assets/0b1047a8-853e-40c8-8426-6c207a91eab5)
+
+
 
 МЕДИЦИНСКИЙ СД☧АВООЧНИК ДЛЯRФЕЛШЕД☧ÅВ медgиз 1952
 [Далее >](https://barionleg.github.io/kodbok/schwester_notice_files/part1.htm)
