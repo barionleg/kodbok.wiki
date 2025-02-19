@@ -21,6 +21,14 @@ https://barionleg.github.io/kodbok/schwester_notice.html
 
 ![msII](https://github.com/user-attachments/assets/37a56be9-8dc7-4674-bd4b-7df626dc253f)
 
+#### flipbook pdf
+
+# [Schwesters_notice](https://aibolem.github.io/react-pdf-flipbook/src/lib/pdf-viewer/schwestn.html)
+
+https://aibolem.github.io/react-pdf-flipbook/src/lib/pdf-viewer/schwestn.html
+
+![image](https://github.com/user-attachments/assets/3db796d4-f3b2-405b-a5ba-79da788c7cfa)
+
 ___
 ___
 
