@@ -1,11 +1,27 @@
 # [Theatrum mundi et temporis](https://github.com/barionleg/kodbok/wiki/Theatrum_mundi_et_temporis) at [WEBARCHIVE](https://archive.org/details/ARes52515/page/n5/mode/2up)
 
+
+
+So well I am representator of BARdOS SCLIAROS grounded willage @т ©Kolkheti in NOVADAYS GEORGIA and by my countings my grand fater in 6_th gen JASON, who was a sailor & medicიჼ or sl'æ©kim & should lived at his time, no matter dates and mithologic scenario ... anyway everything have other explanation not like at ~h~istœry; even calendar is degradate by time. it should be a [13 moons*](https://www.google.com/search?q=how+many+times+are+new+moon+at+year&oq=how+many+times+are+new+moon+at+year&gs_lcrp=EgZjaHJvbWUyBggAEEUYOTIHCAEQIRigATIHCAIQIRigAdIBCTM1MTg5ajBqN6gCCLACAQ&sourceid=chrome&ie=UTF-8) or  with 28 day in each = 364 days & last or first day @ year with yeardate only without month or date. 
+
+![image](https://github.com/user-attachments/assets/817cefe3-f383-4e58-a773-7dacd67f7809)
+
+In [Nordic rune stones](https://en.wikipedia.org/wiki/Runestone) described such db calendbar, there each 19_th year was a justering av data. A best calendar I saw was my sputnica, for whom I was sputnik enligt [sadgegrdzelo სადღეგრძელო тОСт](https://www.facebook.com/watch/?v=755441141950314) there each talk about other and only good things. Who talk bad things about own roots will damned, says old wise. Actually sadgerdzelo or roasts ar spoked by wine or ღBИН²О, but now is ok even with bear or cola, even clean wather H²O. sadgegrdzelo სადღეგრძელო тОСт principals I read out even in that old Physic book. So wemen are also described like a stargates at some cultures of "STARWORdS"; wich actually not ranslatebal and its name is *СТАЯRДВÅРg©*, even like all sciense ... All translation are only for informational purposes, to give understanding what is talk about. Otherwise if somebody have to learn e real Ångströmm spectrometry, have learn a Nordic enad ძi ... At Swedisch Knigdom or Kungahuset movies ar not translated, but just subtitled, because most are / have aducational charachter and no matter on wich language is picture, voice is orginal, like they say, just you have to run after subtitles to get a mind. Not so long times ago was closed Rutracker.org but reopnet again. It actually is people bibliotec, filmotec and repository ... *org* or ord is a word wich reversal is a *gro* დრო dro ... and Rutracker = rekaci art uR or IR ... talk abour our same roots a few century before, who lived so much knowledge around for us, but is so sorry when I see monumental peoples at the street, who at past lives / lifes gave all own resurces to society, to futures generations, who was lied by them who own deficite want attach to people and gave falsch iseric called "history of different saga murseums"; 
+
+moons* = monader [month by meglisch, on wich suddenly talking on *BIRLÄNg* OBS! enligt d'ჼunidвæsel Phisic Chemie enad språks Scientific Translit g = little handwrite or Italic d at Kyrilic ]
+
+### გარე ყდა
+
+![გარე ყდა ](https://raw.githubusercontent.com/barionleg/kodbok/refs/heads/gh-pages/Theatrum_mundi_et_temporis/17301759423.jpg)
+
 OBSERVERA @T ALLT SAGT ÄR OM Physic trykt på LATAN reversalt menades ИАТАЛ; vilket stämmer ej! det bli  И_ÅТTА_J menas oPpAS JL ... i princip när vi kikkar på det movieproduktion eller wissenschaft varken så kallad stipendier eller pasobier = РАССОбЬИЭР, då allt leder till ДВАРдОВЫЙ СКРЕМЛЁВ на ДВАРгПРЕКРАСТНОЙ ПРЛОШАДИ PLACE, где стойт и мой ДჼРÅЛÄС читаеться ДАБРОЛЕС ... 
 
 ... А банальная радруга ЭКА, хоть кузина и поддругом 
     дасст или не дасст u₽pdate, Это ей решать в Пиздесзять ... 
 
+### სათაური
 
+![სათაური](https://raw.githubusercontent.com/barionleg/kodbok/refs/heads/gh-pages/Theatrum_mundi_et_temporis/17301759423_2.jpg) 
 
 #### [.Pdf](https://barionleg.github.io/kodbok/Theatrum_mundi_et_temporis/ARes52515.pdf)
 
@@ -22,6 +38,9 @@ OBSERVERA @T ALLT SAGT ÄR OM Physic trykt på LATAN reversalt menades ИАТА�
 
 #### EARLY PHYSIC BOOK 1589
 
+### ნავიგახუნი თავლა ორტვს სოლის კოორდინატები ლატიტუდა. გვერდი 143
+
+![ნავიგახუნი თავლა ორტვს სოლის კოორდინატები ლატიტუდა. გვერდი 143 ](https://raw.githubusercontent.com/barionleg/kodbok/refs/heads/gh-pages/Theatrum_mundi_et_temporis/17301759423_4.jpg)
 
 C:\Users..\Pictures\Theatrum mundi et temporis GALLUCCI Giovanni Paolo Edité par Giovanni Battista Somasco Venice 1588 ETAT GOOD COUVERTURE RIGIDE Mettre de côté Vendeur Sokol Books Ltd ABA ILAB London Royaume Uni Vendeur AbeBooks
 
@@ -37,6 +56,10 @@ https://raw.githubusercontent.com/barionleg/kodbok/refs/heads/gh-pages/Theatrum_
 Эсксперимонеты тОйсть ЭДскперимонеты для внедрения и воспоминания разных  научных трудов детям в утробе матери, до их рождения ...
 
 особенно ценились музыкальные уникальные т.с. привозные ДВАРгОНАuтиЛЮСЬOmm ... 
+
+### hჼორიზონტი და სახაზავი ტრანსპორტირი. გვერდი 69
+
+![ჼორიზონტი და სახაზავი ტრანსპორტირი. გვერდი 69](https://raw.githubusercontent.com/barionleg/kodbok/refs/heads/gh-pages/Theatrum_mundi_et_temporis/17301759423_3.jpg)
 
 Annotacion hrvatski: https://hrcak.srce.hr/clanak/41722
 
