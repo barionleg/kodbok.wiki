@@ -77,6 +77,13 @@ ___
 ___
 
 
+https://aibolem.github.io/react-pdf-flipbook/src/lib/pdf-viewer/external/pdfjs-2.1.266-dist/web/IjKA_Ru2732924C2.html
+
+![image](https://github.com/user-attachments/assets/2cdc4c03-c010-485b-9171-9d19a626d0d6)
+
+___
+____
+
 https://daisy.org/activities/software/
 
 Программное обеспечение
