@@ -76,6 +76,7 @@ military medical sugery
 ___
 ___
 
+lokalt: K:\Users\28\Documents\Dokuments\ibMedicacen
 
 https://aibolem.github.io/react-pdf-flipbook/src/lib/pdf-viewer/external/pdfjs-2.1.266-dist/web/IjKA_Ru2732924C2.html
 
