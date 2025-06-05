@@ -81,6 +81,9 @@ https://aibolem.github.io/react-pdf-flipbook/src/lib/pdf-viewer/external/pdfjs-2
 
 ![image](https://github.com/user-attachments/assets/2cdc4c03-c010-485b-9171-9d19a626d0d6)
 
+[![image](https://github.com/user-attachments/assets/a6b31ace-90d4-47cf-ad8f-3cbf0b583400)
+](https://ru.wikipedia.org/wiki/Антитела)
+
 ___
 ____
 
