@@ -11,6 +11,7 @@ I will say it (🔞 mind) on d'wordginal Physic Chemie enad dialects Pycckuü la
 
 и.в. 
 
+OCR_ed ☲ 🔥: https://barionleg.github.io/kodbok/anatomy_for_painters/dВарчаи_Е._DB_Анатомия_для_художников.pdf
 
 [ЁНЕ ВАРЧАЙ = iA (ЯRლი ბ мерзский) чrav yons:  anatomy_for_painters: РАㄷщиПЛЕНИЕ До nivå ДВÆРЙ맴В](https://barionleg.github.io/kodbok/anatomy_for_painters/%D0%91%D0%B0%D1%80%D1%87%D0%B0%D0%B8%20%D0%95.%20%D0%90%D0%BD%D0%B0%D1%82%D0%BE%D0%BC%D0%B8%D1%8F%20%D0%B4%D0%BB%D1%8F%20%D1%85%D1%83%D0%B4%D0%BE%D0%B6%D0%BD%D0%B8%D0%BA%D0%BE%D0%B2.pdf)
 
