@@ -153,7 +153,85 @@ Vietnamese [Language pack](https://dl.daisy.org/tools/Amis/languages/Setup-amis-
 ___
 ___
 
+Элемент XML standalone определяет существование внешнего DTD. В дереве сообщений он представлен синтаксическим элементом с типом поля XML.standalone. Значением автономного элемента XML является значение атрибута standalone в объявлении XML. Он всегда является дочерним элементом синтаксического элемента XML.XmlDecl. Для автономного элемента допустимы только значения yes и no . Ниже приведен пример:
+
+```
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!DOCTYPE s1 PUBLIC "http://www.ibm.com/example.dtd" "example.dtd">
+<s1>........</s1>
+
+```
+
+https://www.ibm.com/docs/en/integration-bus/10.0.0?topic=declaration-xmlstandalone
+
 https://barionleg.github.io/kodbok/yrkeskoder/list1_ur.html
 
 <img width="1366" height="768" alt="image" src="https://github.com/user-attachments/assets/b70d3834-4677-45a0-850a-4a9b8de87d06" />
+
+https://raw.githubusercontent.com/barionleg/kodbok/9aadbcee2898d00572e6904bfa85c15d9b2e4047/boockob/1858/ckeerge.svg
+
+
+
+https://barionleg.github.io/kodbok/schwesters_notice/part52.htm
+
+ПИЩЕВОДА ВОСПАЛЕНИЕ (OESOPHAGITIS).Причина—ожоги горячей пищей, спиртом, отравление крепкими кислотами и щелочами, повреждения пищевода инородными телами (рыбья кость и др.).
+
+https://ru.wikipedia.org/wiki/Международная_классификация_болезней
+
+аббревиатуры заболевании
+
+реактор богомолова
+
+https://m-atom.ru/article/2676
+
+[МРТИ](https://www.google.com/search?q=%D0%9C%D0%A0%D0%A2%D0%98&sourceid=chrome&ie=UTF-8)
+
+https://patents.google.com/patent/RU2413314C2/ru
+
+https://patents.google.com/patent/RU2413314C2/ru
+
+<img width="1366" height="768" alt="image" src="https://github.com/user-attachments/assets/3a319c8e-c6bb-4c69-b119-3ce907a65ae1" />
+
+[Описание изобретения к авторскому свидетельству
+Ь ПУЛЬСАЦИОННШ РЕАКТОР, содержащий цилиндрический корпус и расположенные внутри него пульсационную камеру и соединенную с ней с образованием периферийной кольцевой зоны распределительную камеру, пульсопровод , технологические патрубки, отличающийся тем, что, с целью интенсификации процесса, исключения застойных зон и улучшениякачества продукта за счет созданияэффективного режима перемешивания , распределительная камера выполнена в виде стакана с клапаннымлепестковым устройством и центральньм отверстием в днище, над ко- , торым размещена пульсационная камерас закрепленным в нижней части упругим сильфонным элементом, торцоваяповерхность которого имеет форму конуса с осевь1м отверстием, при этом клапанное лепестковое устройстворасположено в верхней части реактора с перекрытием кольцевой зоны.](https://rusneb.ru/catalog/000224_000128_0001161175_19850615_A1_SU/#)
+
+https://rusneb.ru/catalog/000224_000128_0001214192_19860228_A1_SU/
+
+https://rusneb.ru/search/?q=реактор+богомолов&access%5B%5D=open
+
+<img width="1366" height="768" alt="image" src="https://github.com/user-attachments/assets/97194bc1-5256-4ef4-b1ea-2bfaf7a44926" />
+
+[Найдено 2 751 127 результатов](https://rusneb.ru/search/?q=&c[]=8&access[]=open)
+
+[от чего зависит появление родинок с волосами](https://www.google.com/search?q=от+чего+зависит+появление+родинок+с+волосами&sca_esv=bdbe2dd8fffd653b&udm=2&biw=1366&bih=607&sxsrf=AE3TifP-OTLXONZoGeOPnX-s1XVk6mn1jA%3A1760607729485&ei=8b3waIWmGoOnkdUP0P-nuA0&ved=0ahUKEwjF4rTytqiQAxWDU6QEHdD_CdcQ4dUDCBE&uact=5&oq=от+чего+зависит+появление+родинок+с+волосами&gs_lp=Egtnd3Mtd2l6LWltZyJS0L7RgiDRh9C10LPQviDQt9Cw0LLQuNGB0LjRgiDQv9C-0Y_QstC70LXQvdC40LUg0YDQvtC00LjQvdC-0Log0YEg0LLQvtC70L7RgdCw0LzQuEjtP1DKFFiRNnABeACQAQCYAWSgAb4FqgEEMTAuMbgBA8gBAPgBAZgCAqACPsICBxAjGCcYyQLCAgQQABgemAMAiAYBkgcBMqAHuASyBwExuAc1wgcDMi0yyAcL&sclient=gws-wiz-img)
+
+https://medart.lv/ru/rodinki
+
+[melanoma](https://www.google.com/search?q=melanoma&oq=melanoma&aqs=chrome..69i57.4026j0j1&sourceid=chrome&ie=UTF-8)
+
+https://ru.wikipedia.org/wiki/Меланоциты
+
+https://ru.wikipedia.org/wiki/Меланосома
+
+<img width="330" height="201" alt="image" src="https://github.com/user-attachments/assets/5f2b6c95-e523-4510-8aa3-480ec92cb8ca" />
+
+[от чего появляются прирождённые бородавки](https://www.google.com/search?q=от+чего+появляются+прирождённые+бородавки+&sca_esv=bdbe2dd8fffd653b&biw=1366&bih=607&sxsrf=AE3TifPilvtyQV49mHcnJxlOCtbDt0tWGA%3A1760607472347&ei=8LzwaPzeFLPU7M8P06Kj8Q0&ved=0ahUKEwj8lun3taiQAxUzKvsDHVPRKN4Q4dUDCBA&uact=5&oq=от+чего+появляются+прирождённые+бородавки+&gs_lp=Egxnd3Mtd2l6LXNlcnAiT9C-0YIg0YfQtdCz0L4g0L_QvtGP0LLQu9GP0Y7RgtGB0Y8g0L_RgNC40YDQvtC20LTRkdC90L3Ri9C1INCx0L7RgNC-0LTQsNCy0LrQuCAyBRAAGO8FMggQABiABBiiBDIFEAAY7wUyBRAAGO8FMggQABiABBiiBEi0gAFQ6AdYoXhwAXgBkAEAmAFjoAGVCKoBAjE1uAEDyAEA-AEBmAIQoALZCcICChAAGLADGNYEGEfCAgQQIxgnwgIIEAAYgAQYywHCAgYQABgWGB7CAgYQABgHGB7CAgQQABgewgIIEAAYBxgIGB6YAwCIBgGQBgiSBwQxNC4yoAeOXrIHBDEzLjK4B8wJwgcGMi0xMC42yAeUAQ&sclient=gws-wiz-serp)
+
+https://ru.wikipedia.org/wiki/Органеллы
+
+<img width="500" height="398" alt="image" src="https://github.com/user-attachments/assets/d5c0c641-26dd-4a24-90ef-1a062302e9cf" />
+
+https://sv.wikipedia.org/wiki/Fotosyntes
+
+<img width="800" height="685" alt="image" src="https://github.com/user-attachments/assets/55e227d2-2ddc-400c-8f33-0e09eb9f32ba" />
+
+https://github.com/barionleg/kodbok/blob/gh-pages/boockob/1858/chloroplast.svg
+
+<img width="1445" height="732" alt="image" src="https://github.com/user-attachments/assets/c670bbfc-227d-40ba-ba19-52b80e2d4dff" />
+
+L:/Umstwenni_R₽/3AWITAdi/kpfu/IR-kpfu/biology-medicine/struktura-instituta/kafedry/kafedra-fiziologii-cheloveka-i-zhivotnyh/nauchnaya-rabota-studentov-i-prepodavatelej/dissertacii.htm
+
+
+
+
 
