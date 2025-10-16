@@ -223,6 +223,8 @@ https://ru.wikipedia.org/wiki/Органеллы
 
 https://sv.wikipedia.org/wiki/Fotosyntes
 
+Thylacoid
+
 <img width="800" height="685" alt="image" src="https://github.com/user-attachments/assets/55e227d2-2ddc-400c-8f33-0e09eb9f32ba" />
 
 https://github.com/barionleg/kodbok/blob/gh-pages/boockob/1858/chloroplast.svg
@@ -231,6 +233,41 @@ https://github.com/barionleg/kodbok/blob/gh-pages/boockob/1858/chloroplast.svg
 
 L:/Umstwenni_R₽/3AWITAdi/kpfu/IR-kpfu/biology-medicine/struktura-instituta/kafedry/kafedra-fiziologii-cheloveka-i-zhivotnyh/nauchnaya-rabota-studentov-i-prepodavatelej/dissertacii.htm
 
+ttps://ru.wikipedia.org/wiki/Кислород
+
+https://ru.wikipedia.org/wiki/Геостационарная_орбита
+
+boockob/1858/Endomembrane_system_diagram_ur.svg
+
+https://barionleg.github.io/kodbok/boockob/1858/spisok_sokrascheniy.pdf
+
+https://barionleg.github.io/kodbok/boockob/1858/Словарь%20медицинских%20терминов.pdf
+
+https://barionleg.github.io/kodbok/boockob/1858/Сокращения%20-%20Справочник%20MSD%20Профессиональная%20версия.pdf
+
+https://ru.wikipedia.org/wiki/Геосинхронная_орбита
+
+Аполлон-8 8-ноллопя
+
+https://ru.wikipedia.org/wiki/Аполлон-8
+
+[ПИЩЕВОДА ВОСПАЛЕНИЕ (OESOPHAGITIS).Причина—ожоги
+
+горячей пищей, спиртом, отравление крепкими кислотами и щелочами, повреждения пищевода инородными телами (рыбья кость и др.).](https://barionleg.github.io/kodbok/schwesters_notice/part52.htm)
+
+https://verimed.ru/articles/raznoye/kak-lechit-ozhogi-ot-metadona/
+
+https://crbsosn74.ru/ru/prichiny-ozhogov-ot-metadona
+
+[ожоги при инъекции](https://www.google.com/search?sca_esv=bdbe2dd8fffd653b&sxsrf=AE3TifMjtRdlTLCMjUmKDOMeA-ocaNcYgg:1760607270434&udm=2&fbs=AIIjpHw2KGh6wpocn18KLjPMw8n5hbs_MEok0im-cglyXMxaEU5GuM8t7Q0xyg9Z04m1hBfUDQXY6lDbspmOKXm44EhqJ6SASwLnP_2aExUXwSc4t5OElG2pS_D-7C2AlJHHJrYsFmRNJp4I89F7tn0V_9v41CJKRSSS0mSpgqFRtBkF58D05q0DR7wwXnAg5tbIabWg-LYp&q=%D0%BE%D0%B6%D0%BE%D0%B3%D0%B8+%D0%BF%D1%80%D0%B8+%D0%B8%D0%BD%D1%8A%D0%B5%D0%BA%D1%86%D0%B8%D0%B8&sa=X&ved=2ahUKEwjj0MWXtaiQAxUiNPsDHY0yI00QtKgLegQIFRAB&biw=1366&bih=607&dpr=1)
+
+<img width="284" height="177" alt="image" src="https://github.com/user-attachments/assets/d0fdca90-908d-4f62-9b5c-be15f75c6e6b" />
+
+🚆 между этим всем есть тО 📖 чтО
+
+Solar System
+
+https://ru.wikipedia.org/wiki/Кислород
 
 
 
