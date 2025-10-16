@@ -149,3 +149,11 @@ Swedish [Language pack](https://dl.daisy.org/tools/Amis/languages/Setup-amis-lan
 Tamil [Language pack](https://dl.daisy.org/tools/Amis/languages/Setup-amis-langpack-Tamil.exe) / [Complete installer](https://dl.daisy.org/tools/Amis/languages/Setup-amis-Tamil.exe) Translation created by Sreeja Pam
 Traditional Chinese [Language pack](https://dl.daisy.org/tools/Amis/languages/Setup-amis-langpack-TraditionalChinese.exe) / [Complete installer](https://dl.daisy.org/tools/Amis/languages/Setup-amis-TraditionalChinese.exe) Translation created by the [Taiwan Digital Talking Books Association](http://www.tdtb.org/index.php)
 Vietnamese [Language pack](https://dl.daisy.org/tools/Amis/languages/Setup-amis-langpack-Vietnamese.exe) / [Complete installer](https://dl.daisy.org/tools/Amis/languages/Setup-amis-Vietnamese.exe) Translation created by Hoang Moc Kien
+
+___
+___
+
+https://barionleg.github.io/kodbok/yrkeskoder/list1_ur.html
+
+<img width="1366" height="768" alt="image" src="https://github.com/user-attachments/assets/b70d3834-4677-45a0-850a-4a9b8de87d06" />
+
