@@ -294,6 +294,13 @@ need korrigeringar enligt: A geostationary orbit, also referred to as a geosynch
 [geospatial orbit circle length](https://www.google.com/search?q=geospatial+orbit+circle+length&oq=geospatial+orbit+circle+length&aqs=chrome..69i57.14454j0j1&sourceid=chrome&ie=UTF-8)
 
 <img width="1366" height="768" alt="image" src="https://github.com/user-attachments/assets/77952d05-a970-4938-9459-035a8afb4691" />
+
+햎
  
+https://en.wikipedia.org/wiki/Geostationary_orbit
 
+앨
 
+햎엘앨모츠®
+
+햎엘앨
