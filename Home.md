@@ -269,6 +269,9 @@ Solar System
 
 https://ru.wikipedia.org/wiki/Кислород
 
+need korrigeringar
 
+```
+ <desc xml:lang="ru">d'based on PhysiChemie enad dialect & HögbÆRg HÅgel ₾'Institutets controll сu'тква si'tyba სი'ტყვა Geostationär OPpbit or orbit ÄRE in 46 000 km från center av det spacekraft kallad 'planetagen' center, so that diagramm need changes, as well many moore trophy = трофей, enligt so kallad google, welchet är elgoog i stället och describer mänskliga 'suli' eller 'i_ljus' uPpladdning till högre staхунი och vidare ... Aibolem bARionleg ibanknatoprad composarc uoxys, tills 🔛  VD_re d'NКВД YNKdBVLGARI eller simplifierad Lee мерзкий. </desc>
 
-
+```
