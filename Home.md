@@ -269,9 +269,21 @@ Solar System
 
 https://ru.wikipedia.org/wiki/Кислород
 
-need korrigeringar
+
 
 ```
  <desc xml:lang="ru">d'based on PhysiChemie enad dialect & HögbÆRg HÅgel ₾'Institutets controll сu'тква si'tyba სი'ტყვა Geostationär OPpbit or orbit ÄRE in 46 000 km från center av det spacekraft kallad 'planetagen' center, so that diagramm need changes, as well many moore trophy = трофей, enligt so kallad google, welchet är elgoog i stället och describer mänskliga 'suli' eller 'i_ljus' uPpladdning till högre staхунი och vidare ... Aibolem bARionleg ibanknatoprad composarc uoxys, tills 🔛  VD_re d'NКВД YNKdBVLGARI eller simplifierad Lee мерзкий. </desc>
 
 ```
+
+
+https://barionleg.github.io/kodbok/boockob/1858/compososcher_ud_y_geosppacial_c_ohmparico_ni_oppbits.svg
+
+need korrigeringar enligt: A geostationary orbit, also referred to as a geosynchronous equatorial orbit (GEO), is a circular geosynchronous orbit 35,786 km (22,236 mi) in altitude above Earth's equator, 42,164 km (26,199 mi) in radius from Earth's center, and following the direction of Earth's rotation.
+
+"42,164 km in radius from Earth's center (från Planetagen's center),  but on diagram messured från Ö surface ...
+
+<img width="360" height="360" alt="image" src="https://raw.githubusercontent.com/barionleg/kodbok/680dfa8b2214a65c4198919b74d4e54e823105c2/boockob/1858/compososcher_ud_y_geosppacial_c_ohmparico_ni_oppbits.svg" />
+
+
+
