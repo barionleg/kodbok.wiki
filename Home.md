@@ -285,5 +285,15 @@ need korrigeringar enligt: A geostationary orbit, also referred to as a geosynch
 
 <img width="360" height="360" alt="image" src="https://raw.githubusercontent.com/barionleg/kodbok/680dfa8b2214a65c4198919b74d4e54e823105c2/boockob/1858/compososcher_ud_y_geosppacial_c_ohmparico_ni_oppbits.svg" />
 
+# edited changes of .svg animaconi made on s.c. (so called) Helloween dedicated because 🦇 HœllowæN or ხელოვაჼი = hiiclass ARTER (ARTWEST & ARTYSK). ARTEER are Отher ...
+
+
+<img width="28" height="28" alt="image" src="https://github.com/user-attachments/assets/67c2b743-c44a-47a9-b812-9fd070a4db2a" />
+
+
+[geospatial orbit circle length](https://www.google.com/search?q=geospatial+orbit+circle+length&oq=geospatial+orbit+circle+length&aqs=chrome..69i57.14454j0j1&sourceid=chrome&ie=UTF-8)
+
+<img width="1366" height="768" alt="image" src="https://github.com/user-attachments/assets/77952d05-a970-4938-9459-035a8afb4691" />
+ 
 
 
