@@ -1,5 +1,13 @@
 [Welcome to the kodbök wiki!](https://github.com/barionleg/kodbok/wiki/Home)
 
+kodbök codebook NOтЭ₽боок NÅTØbook && All coder, koder mm från mitt OჯAhი ComPoSARC & ЭРекЛес БижАнიㄱ 
+
+928 && 1932 TbIICSAP АссамбЛэР 
+
+©YAMÅHÄтიტ & ©uмунОтЭтტი მგოსანის 800 (ტი JAhRES JიbillÅR) წლისთავს მიიძღვნილი 
+
+იhAckლი ბ.
+
 # 🔞
 
 I will say it (🔞 mind) on d'wordginal Physic Chemie enad dialects Pycckuü language, wich are proffesional tool when learning (rememdBæring) thigs, lon time gone!
