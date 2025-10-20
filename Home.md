@@ -49,6 +49,8 @@ https://aibolem.github.io/react-pdf-flipbook/src/lib/pdf-viewer/schwestn.html
 ___
 ___
 
+lokalt:  L:/Umstwenni_R₽/liBRES
+
 https://barionleg.github.io/kodbok/boockob/1839_Konspekt_lekcii_Fiziologiya_rastenii/index.html
 
 <img width="1366" height="768" alt="image" src="https://github.com/user-attachments/assets/13a6679c-3f69-4ea2-95ed-e82af7344dea" />
