@@ -49,7 +49,12 @@ https://aibolem.github.io/react-pdf-flipbook/src/lib/pdf-viewer/schwestn.html
 ___
 ___
 
+Физиология растений
+
+
 lokalt:  L:/Umstwenni_R₽/liBRES
+
+https://github.com/barionleg/kodbok/edit/gh-pages/boockob/1839_Konspekt_lekcii_Fiziologiya_rastenii/readme.md
 
 https://barionleg.github.io/kodbok/boockob/1839_Konspekt_lekcii_Fiziologiya_rastenii/index.html
 
