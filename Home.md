@@ -1,5 +1,7 @@
 [Welcome to the kodbök wiki!](https://github.com/barionleg/kodbok/wiki/Home)
 
+
+
 kodbök codebook NOтЭ₽боок NÅTØbook && All coder, koder mm från mitt OჯAhი ComPoSARC & ЭРекЛес БижАнიㄱ 
 
 928 && 1932 TbIICSAP АссамбЛэР 
