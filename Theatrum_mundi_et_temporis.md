@@ -1,8 +1,25 @@
-## [Theatrum mundi et temporis](https://github.com/barionleg/kodbok/wiki/Theatrum_mundi_et_temporis) at [WEBARCHIVE](https://archive.org/details/ARes52515/page/n5/mode/2up)
+## [Theatrum mundi et temporis](https://github.com/barionleg/kodbok/wiki/Theatrum_mundi_et_temporis) 
+
+at [WEBARCHIVE](https://archive.org/details/ARes52515/page/n5/mode/2up)
 
 # 1589 Printed Book about Physic https://barionleg.github.io/kodbok/Theatrum_mundi_et_temporis/ARes52515.pdf
 
+... А банальная радруга ЭКА, хоть кузина и поддругом дасст или не дасст u₽pdate, Это ей решать в Пиздесзять ... 
 
+#### [.Pdf](https://barionleg.github.io/kodbok/Theatrum_mundi_et_temporis/ARes52515.pdf) 
+
+#### .[html hocr](https://barionleg.github.io/kodbok/Theatrum_mundi_et_temporis/ARes52515_hocr.html) 
+
+#### [.text djvu](https://barionleg.github.io/kodbok/Theatrum_mundi_et_temporis/ARes52515_djvu.htm) 
+
+### Theatrum mundi et temporis [horizonte.html text](https://barionleg.github.io/kodbok/Theatrum_mundi_et_temporis/horizonte.html) 
+
+## [hrvatski](https://barionleg.github.io/kodbok/Theatrum_mundi_et_temporis/hrvatski_06-Martinovic-Grisogono_na_spanjolskom%203.pdf) <img width="1366" height="768" alt="image" src="https://github.com/user-attachments/assets/5165e03e-45f1-4814-b367-b68dec35fea6" /> Physic Chemie d'вÅРdgiнøЛი© enad Py_C_ckuü = ₽_RussiAИ or ₽_RußiÅჼ by LOMONOSOV && MENdELEEV (Lёв LЭØ; MЭØ; HЭØ; ₾'GeospÅტიal ДвÅRdbiттØㅎ 
+
+# [uR⛢ )](https://barionleg.github.io/kodbok/Theatrum_mundi_et_temporis/uR_hrvatski_06-Martinovic-Grisogono_na_spanjolskom%203.pdf)
+
+___
+___
 
 So well I am representator of BARdOS SCLIAROS grounded willage @т ©Kolkheti in NOVADAYS GEORGIA and by my countings my grand fater in 6_th gen JASON, who was a sailor & medicიჼ or sl'æ©kim & should lived at his time, no matter dates and mithologic scenario ... anyway everything have other explanation not like at ~h~istœry; even calendar is degradate by time. it should be a [13 moons*](https://www.google.com/search?q=how+many+times+are+new+moon+at+year&oq=how+many+times+are+new+moon+at+year&gs_lcrp=EgZjaHJvbWUyBggAEEUYOTIHCAEQIRigATIHCAIQIRigAdIBCTM1MTg5ajBqN6gCCLACAQ&sourceid=chrome&ie=UTF-8) or  with 28 day in each = 364 days & last or first day @ year with yeardate only without month or date. 
 
