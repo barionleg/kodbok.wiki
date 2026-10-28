@@ -28,8 +28,6 @@ OCR_ed ☲ 🔥: https://barionleg.github.io/kodbok/anatomy_for_painters/dВар
 <img width="1332" height="706" alt="image" src="https://github.com/user-attachments/assets/53923f6f-d3ef-4cfa-892f-6723a6ceb60b" />
 
 
-![image](https://github.com/user-attachments/assets/30d934b9-dde2-4883-83c7-fce6eee526ae)
-
 lokalt: H:\Users\**\Documents_A_K\BOOK PS\ЕНЁ БАРЧАИ 
 
 # preliminerad maskintålkning till ka-GE georgiska altså. 
@@ -39,6 +37,9 @@ https://barionleg.github.io/kodbok/anatomy_for_painters/BARCSAYJEN%C5%90_ka-ge.p
 <img width="337" height="463" alt="image" src="https://github.com/user-attachments/assets/36ebe1ff-c14f-4d02-b9e7-d475d8d86110" /> <img width="211" height="290" alt="image" src="https://github.com/user-attachments/assets/dbcf63bf-06e9-40f8-bb3d-b05213656786" /> <img width="340" height="435" alt="image" src="https://github.com/user-attachments/assets/a557067d-e9fa-43ff-aa87-c45c788d8aed" />
 ___
 ___
+
+![image](https://github.com/user-attachments/assets/30d934b9-dde2-4883-83c7-fce6eee526ae)
+
 
 https://barionleg.github.io/kodbok/schwester_notice.html
 
